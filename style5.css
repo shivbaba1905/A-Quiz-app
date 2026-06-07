@@ -1,0 +1,108 @@
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .quiz-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 450px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #1a1a1a;
+            font-size: 20px;
+        }
+
+        /* Options Buttons Design */
+        .options-container {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option-btn {
+            background-color: #f8fafc;
+            border: 2px solid #e2e8f0;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 16px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s;
+            outline: none;
+        }
+
+        .option-btn:hover {
+            background-color: #edf2f7;
+            border-color: #cbd5e1;
+        }
+
+        /* Option select hone par blue color */
+        .option-btn.selected {
+            background-color: #e0f2fe;
+            border-color: #3b82f6;
+            color: #0369a1;
+            font-weight: bold;
+        }
+
+        /* Next Button Layout */
+        .footer {
+            margin-top: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #question-counter {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .btn-next {
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn-next:hover {
+            background-color: #2563eb;
+        }
+
+        /* Result View CSS */
+        .result-view {
+            text-align: center;
+        }
+
+        .score-text {
+            font-size: 24px;
+            color: #10b981;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .btn-restart {
+            background-color: #10b981;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
